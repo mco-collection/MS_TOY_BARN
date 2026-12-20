@@ -1769,20 +1769,22 @@
     "name": "志村菜奈",
     "series": "僕のヒーローアカデミア",
     "price": 2480,
-    "status": "waiting",
+    "status": "shipping",
     "draftId": 2071018648,
     "purchasePrice": 1092,
-    "shipping": null,
+    "shipping": 450,
     "feeRate": 0.1,
     "listingTitle": "FUNKO POP! 僕のヒーローアカデミア 志村菜奈 #1811",
     "photoUrls": [
       "https://static.mercdn.net/draft/photos/9615774045679399971_2071018648_1.jpg",
       "https://static.mercdn.net/draft/photos/9615774045679399971_2071018648_2.jpg"
     ],
-    "memo": "メルカリ「ノマド＝POPさん」下書き。未公開。管理番号 CP-M02-01。4インチ：定形外郵便を予定、発送4〜7日。仕入原価は既存のMTB手元データを優先し要照合。 2便 完全原価（実支払102,622円を商品代比例＋送料関税サイズ換算で按分）。",
-    "source": "mercari_draft_2026-10-25",
+    "memo": "管理番号 CP-M02-01。4インチ：定形外郵便を予定、発送4〜7日。仕入原価は既存のMTB手元データを優先し要照合。 2便 完全原価（実支払102,622円を商品代比例＋送料関税サイズ換算で按分）。 2026-12-20発送済み（本人報告）。実送料 450円。メルカリ取引中・取引完了待ち。",
+    "source": "mercari_shipped_2026-12-20",
     "draftCreatedAt": "2026-10-25",
-    "managementCode": "CP-M02-01"
+    "managementCode": "CP-M02-01",
+    "mercariId": "m35396212312",
+    "shippedAt": "2026-12-20"
   },
   {
     "id": "mercari-draft-1122035511",
@@ -2322,21 +2324,23 @@
     "pop": "1649",
     "name": "NARUTO 我愛羅 #1649 2024夏限定",
     "series": "",
-    "price": 3480,
-    "status": "waiting",
+    "price": 3499,
+    "status": "shipping",
     "draftId": 2106720811,
     "purchasePrice": 1397,
-    "shipping": null,
+    "shipping": 650,
     "feeRate": 0.1,
     "listingTitle": "FUNKO POP! NARUTO 我愛羅 #1649 2024夏限定",
     "photoUrls": [
       "https://static.mercdn.net/draft/photos/9615774045679399971_2106720811_1.jpg",
       "https://static.mercdn.net/draft/photos/9615774045679399971_2106720811_2.jpg"
     ],
-    "memo": "メルカリ下書き・未公開。仕入原価は要照合。配送方法と発送元は要確認。 完全原価 1397円（2026-09-30 第一回招集兵士原価表と管理番号で照合）。",
-    "source": "mercari_draft_2026-10-26",
+    "memo": "仕入原価は要照合。配送方法と発送元は要確認。 完全原価 1397円（2026-09-30 第一回招集兵士原価表と管理番号で照合）。 2026-12-20発送済み（本人報告）。実送料 650円。メルカリ取引中・取引完了待ち。",
+    "source": "mercari_shipped_2026-12-20",
     "draftCreatedAt": "2026-10-25",
-    "managementCode": "MN-01-05"
+    "managementCode": "MN-01-05",
+    "mercariId": "m21955449547",
+    "shippedAt": "2026-12-20"
   },
   {
     "id": "mercari-draft-1042662180",
